@@ -1,0 +1,233 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>Gujarati Recipe Book</title>
+
+<style type="text/css">
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #fff8e8;
+    color: #54351c;
+}
+
+header {
+    background: #e87922;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #713b19;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #c45b17;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.recipe {
+    background: white;
+    margin: 25px 0;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e8c49c;
+    overflow: auto;
+}
+
+.recipe img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    float: left;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+button {
+    background: #e87922;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.details {
+    display: none;
+    background: #fff1d5;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #713b19;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+<script type="text/javascript">
+function showRecipe(id) {
+    var x = document.getElementById(id);
+
+    if (x.style.display == "block") {
+        x.style.display = "none";
+    } else {
+        x.style.display = "block";
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🍲 ગુજરાતી રેસીપી બુક 🍲</h1>
+<h3>ગુજરાતી સ્વાદ અને પરંપરાનો ખજાનો</h3>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#recipes">Recipes</a>
+<a href="#about">About</a>
+</nav>
+
+<center>
+<marquee>
+<h2>ગુજરાતી વાનગીઓનો અદ્ભુત સ્વાદ માણો!</h2>
+</marquee>
+</center>
+
+<div class="container" id="recipes">
+
+<!-- DHOKLA -->
+<div class="recipe">
+<img src="https://www.tanatan.com.au/web/image/8493-778d120a/khaman-dhokla-gujarati.jpg"
+alt="Khaman Dhokla">
+
+<h2>1. ખમણ ઢોકળા</h2>
+<p>સોફ્ટ અને સ્વાદિષ્ટ ગુજરાતી ખમણ ઢોકળા.</p>
+
+<button onclick="showRecipe('r1')">View Recipe</button>
+
+<div class="details" id="r1">
+<h3>સામગ્રી</h3>
+<p>બેસન, લીંબુ, ખાંડ, મીઠું, ઈનો, રાઈ અને લીલા મરચાં.</p>
+<h3>બનાવવાની રીત</h3>
+<p>બેસનમાં પાણી અને મસાલા ઉમેરી ખીરું બનાવો.
+ઈનો નાખી મિક્સ કરો અને વાસણમાં બાફી લો.
+ઉપર રાઈનો વઘાર કરો.</p>
+</div>
+</div>
+
+<!-- THEPLA -->
+<div class="recipe">
+<img src="https://www.indubenkhakhrawala.com/wp-content/uploads/2025/04/Gujarati-Methi-Thepla-Made-By-Induben-Khakhrawala.jpg"
+alt="Methi Thepla">
+
+<h2>2. મેથી થેપલા</h2>
+<p>મેથી અને મસાલાથી બનેલા સ્વાદિષ્ટ થેપલા.</p>
+
+<button onclick="showRecipe('r2')">View Recipe</button>
+
+<div class="details" id="r2">
+<h3>સામગ્રી</h3>
+<p>ઘઉંનો લોટ, મેથી, દહીં, હળદર, મરચું,
+મીઠું અને તેલ.</p>
+<h3>બનાવવાની રીત</h3>
+<p>બધી સામગ્રી ભેળવી લોટ બાંધો.
+પાતળા થેપલા વણી તવા પર તેલ નાખી શેકો.</p>
+</div>
+</div>
+
+<!-- UNDIYU -->
+<div class="recipe">
+<img src="https://wiproappliances.com/cdn/shop/articles/Undhiyu_Recipe_Traditional_Gujarati_Winter_Feast_processed_by_imagy_cc2bed5c-736a-4038-840c-75dd917dd7dd.jpg?v=1765994356"
+alt="Gujarati Undhiyu">
+
+<h2>3. ગુજરાતી ઊંધિયું</h2>
+<p>શિયાળાની ખાસ પરંપરાગત ગુજરાતી વાનગી.</p>
+
+<button onclick="showRecipe('r3')">View Recipe</button>
+
+<div class="details" id="r3">
+<h3>સામગ્રી</h3>
+<p>રીંગણ, બટાકા, વટાણા, શક્કરિયા,
+મેથીના મુઠિયા અને લીલો મસાલો.</p>
+<h3>બનાવવાની રીત</h3>
+<p>બધી શાકભાજીમાં મસાલો ભેળવો.
+મુઠિયા ઉમેરો અને ધીમા તાપે ચડવા દો.</p>
+</div>
+</div>
+
+<!-- KADHI -->
+<div class="recipe">
+<img src="https://foodhistoria.com/wp-content/uploads/2023/04/Screenshot_10.png"
+alt="Gujarati Kadhi">
+
+<h2>4. ગુજરાતી કઢી</h2>
+<p>ખાટી-મીઠી અને સ્વાદિષ્ટ ગુજરાતી કઢી.</p>
+
+<button onclick="showRecipe('r4')">View Recipe</button>
+
+<div class="details" id="r4">
+<h3>સામગ્રી</h3>
+<p>દહીં, ચણાનો લોટ, પાણી, આદુ,
+લીલાં મરચાં, ખાંડ અને મીઠું.</p>
+<h3>બનાવવાની રીત</h3>
+<p>દહીં અને ચણાનો લોટ મિક્સ કરો.
+પાણી ઉમેરી ઉકાળો અને મસાલાનો વઘાર કરો.</p>
+</div>
+</div>
+
+<!-- FAFDA -->
+<div class="recipe">
+<img src="https://www.thetasteofgujarat.com/assets/best-dishes/fafda-jalebi.webp"
+alt="Gujarati Fafda">
+
+<h2>5. ગુજરાતી ફાફડા</h2>
+<p>ક્રિસ્પી અને મસાલેદાર ગુજરાતી ફાફડા.</p>
+
+<button onclick="showRecipe('r5')">View Recipe</button>
+
+<div class="details" id="r5">
+<h3>સામગ્રી</h3>
+<p>ચણાનો લોટ, અજમો, મીઠું, હળદર,
+તેલ અને પાપડખાર.</p>
+<h3>બનાવવાની રીત</h3>
+<p>ચણાના લોટમાં મસાલા નાખી લોટ બાંધો.
+પાતળા ફાફડા બનાવી ગરમ તેલમાં તળો.</p>
+</div>
+</div>
+
+</div>
+
+<center id="about">
+<h2>અમારા વિશે</h2>
+<p>ગુજરાતી ભોજન અને પરંપરાગત વાનગીઓની દુનિયામાં આપનું સ્વાગત છે.</p>
+</center>
+
+<footer>
+<p>Gujarati Recipe Book | Made with ❤️</p>
+</footer>
+
+</body>
+</html>
